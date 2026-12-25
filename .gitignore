@@ -24,3 +24,9 @@ barista.local.conf
 
 # Claude Code local settings (not shared)
 .claude/settings.local.json
+
+# Local environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+!.env.template
